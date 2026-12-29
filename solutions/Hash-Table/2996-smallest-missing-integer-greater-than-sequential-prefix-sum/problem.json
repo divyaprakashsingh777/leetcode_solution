@@ -1,0 +1,8 @@
+{
+  "id": 2996,
+  "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+  "topic": "Hash-Table",
+  "slug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+  "difficulty": "Easy",
+  "extension": "java"
+}
