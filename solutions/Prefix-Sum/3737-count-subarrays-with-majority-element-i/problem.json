@@ -1,0 +1,8 @@
+{
+  "id": 3737,
+  "title": "Count Subarrays With Majority Element I",
+  "topic": "Prefix-Sum",
+  "slug": "count-subarrays-with-majority-element-i",
+  "difficulty": "Medium",
+  "extension": "java"
+}
