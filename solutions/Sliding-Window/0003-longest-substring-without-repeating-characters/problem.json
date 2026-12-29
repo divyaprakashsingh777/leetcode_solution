@@ -1,0 +1,8 @@
+{
+  "id": 3,
+  "title": "Longest Substring Without Repeating Characters",
+  "topic": "Sliding-Window",
+  "slug": "longest-substring-without-repeating-characters",
+  "difficulty": "Medium",
+  "extension": "java"
+}

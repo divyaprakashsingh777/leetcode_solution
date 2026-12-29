@@ -4,7 +4,7 @@ hello guyssss
 ## Browse by topic
 
 <!-- index:start -->
-**60 problems archived** · 23 Easy · 25 Medium · 12 Hard
+**67 problems archived** · 26 Easy · 29 Medium · 12 Hard
 
 ### Array (2)
 
@@ -62,10 +62,11 @@ hello guyssss
 | 3310 | [Remove Methods From Project](https://leetcode.com/problems/remove-methods-from-project/) | Medium | [Code](solutions/Graph-Theory/3310-remove-methods-from-project/Solution.java) |
 | 3620 | [Network Recovery Pathways](https://leetcode.com/problems/network-recovery-pathways/) | Hard | [Code](solutions/Graph-Theory/3620-network-recovery-pathways/Solution.java) |
 
-### Greedy (6)
+### Greedy (7)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
+| 1833 | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) | Medium | [Code](solutions/Greedy/1833-maximum-ice-cream-bars/Solution.java) |
 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game/) | Medium | [Code](solutions/Greedy/1927-sum-game/Solution.java) |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Medium | [Code](solutions/Greedy/2029-stone-game-ix/Solution.java) |
 | 3014 | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | Easy | [Code](solutions/Greedy/3014-minimum-number-of-pushes-to-type-word-i/Solution.java) |
@@ -73,11 +74,12 @@ hello guyssss
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | Medium | [Code](solutions/Greedy/3723-maximize-sum-of-squares-of-digits/Solution.java) |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | Medium | [Code](solutions/Greedy/3727-maximum-alternating-sum-of-squares/Solution.java) |
 
-### Hash Table (3)
+### Hash Table (4)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [Code](solutions/Hash-Table/0013-roman-to-integer/Solution.java) |
+| 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Easy | [Code](solutions/Hash-Table/1189-maximum-number-of-balloons/Solution.java) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy | [Code](solutions/Hash-Table/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/Solution.java) |
 | 3518 | [Smallest Palindromic Rearrangement II](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/) | Hard | [Code](solutions/Hash-Table/3518-smallest-palindromic-rearrangement-ii/Solution.java) |
 
@@ -87,10 +89,18 @@ hello guyssss
 |---:|:---|:---|:---|
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [Code](solutions/Heap/1464-maximum-product-of-two-elements-in-an-array/Solution.java) |
 
-### Math (3)
+### Linked List (2)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [Code](solutions/Linked-List/0002-add-two-numbers/Solution.java) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [Code](solutions/Linked-List/0019-remove-nth-node-from-end-of-list/Solution.java) |
+
+### Math (4)
+
+| # | Question | Difficulty | Solution |
+|---:|:---|:---|:---|
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Code](solutions/Math/0009-palindrome-number/Solution.java) |
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Easy | [Code](solutions/Math/3622-check-divisibility-by-digit-sum-and-product/Solution.java) |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy | [Code](solutions/Math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/Solution.java) |
 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | Easy | [Code](solutions/Math/3982-sum-of-integers-with-maximum-digit-range/Solution.java) |
@@ -113,10 +123,11 @@ hello guyssss
 |---:|:---|:---|:---|
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) | Medium | [Code](solutions/Prefix-Sum/3737-count-subarrays-with-majority-element-i/Solution.java) |
 
-### Sliding Window (1)
+### Sliding Window (2)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Code](solutions/Sliding-Window/0003-longest-substring-without-repeating-characters/Solution.java) |
 | 2904 | [Shortest and Lexicographically Smallest Beautiful String](https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/) | Medium | [Code](solutions/Sliding-Window/2904-shortest-and-lexicographically-smallest-beautiful-string/Solution.java) |
 
 ### Sorting (3)
@@ -149,7 +160,7 @@ hello guyssss
 |---:|:---|:---|:---|
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [Code](solutions/Trie/0014-longest-common-prefix/Solution.java) |
 
-### Two Pointers (9)
+### Two Pointers (10)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -158,6 +169,7 @@ hello guyssss
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [Code](solutions/Two-Pointers/0027-remove-element/Solution.java) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [Code](solutions/Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/Solution.java) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Code](solutions/Two-Pointers/0075-sort-colors/Solution.java) |
+| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | [Code](solutions/Two-Pointers/0088-merge-sorted-array/Solution.cpp) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [Code](solutions/Two-Pointers/0189-rotate-array/Solution.java) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | [Code](solutions/Two-Pointers/1961-check-if-string-is-a-prefix-of-array/Solution.java) |
 | 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | Medium | [Code](solutions/Two-Pointers/3867-sum-of-gcd-of-formed-pairs/Solution.java) |
