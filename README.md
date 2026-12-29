@@ -4,7 +4,7 @@ hello guyssss
 ## Browse by topic
 
 <!-- index:start -->
-**40 problems archived** · 13 Easy · 19 Medium · 8 Hard
+**50 problems archived** · 19 Easy · 21 Medium · 10 Hard
 
 ### Array (2)
 
@@ -19,10 +19,12 @@ hello guyssss
 |---:|:---|:---|:---|
 | 3348 | [Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard | [Code](solutions/Backtracking/3348-smallest-divisible-digit-product-ii/Solution.java) |
 
-### Binary Search (2)
+### Binary Search (4)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | [Code](solutions/Binary-Search/0004-median-of-two-sorted-arrays/Solution.java) |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Code](solutions/Binary-Search/0035-search-insert-position/Solution.java) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [Code](solutions/Binary-Search/1201-ugly-number-iii/Solution.java) |
 | 3501 | [Maximize Active Section with Trade II](https://leetcode.com/problems/maximize-active-section-with-trade-ii/) | Hard | [Code](solutions/Binary-Search/3501-maximize-active-section-with-trade-ii/Solution.java) |
 
@@ -40,7 +42,7 @@ hello guyssss
 | 3513 | [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | Medium | [Code](solutions/Bit-Manipulation/3513-number-of-unique-xor-triplets-i/Solution.java) |
 | 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | Medium | [Code](solutions/Bit-Manipulation/3514-number-of-unique-xor-triplets-ii/Solution.java) |
 
-### Dynamic Programming (4)
+### Dynamic Programming (5)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -48,6 +50,7 @@ hello guyssss
 | 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Medium | [Code](solutions/Dynamic-Programming/0877-stone-game/Solution.java) |
 | 1563 | [Stone Game V](https://leetcode.com/problems/stone-game-v/) | Hard | [Code](solutions/Dynamic-Programming/1563-stone-game-v/Solution.java) |
 | 1872 | [Stone Game VIII](https://leetcode.com/problems/stone-game-viii/) | Hard | [Code](solutions/Dynamic-Programming/1872-stone-game-viii/Solution.java) |
+| 3336 | [Find the Number of Subsequences With Equal GCD](https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd/) | Hard | [Code](solutions/Dynamic-Programming/3336-find-the-number-of-subsequences-with-equal-gcd/Solution.java) |
 
 ### Graph Theory (2)
 
@@ -81,11 +84,24 @@ hello guyssss
 |---:|:---|:---|:---|
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [Code](solutions/Heap/1464-maximum-product-of-two-elements-in-an-array/Solution.java) |
 
-### Math (1)
+### Math (2)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Easy | [Code](solutions/Math/3622-check-divisibility-by-digit-sum-and-product/Solution.java) |
+| 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy | [Code](solutions/Math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/Solution.java) |
+
+### Matrix (1)
+
+| # | Question | Difficulty | Solution |
+|---:|:---|:---|:---|
+| 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | Easy | [Code](solutions/Matrix/1260-shift-2d-grid/Solution.java) |
+
+### Number Theory (1)
+
+| # | Question | Difficulty | Solution |
+|---:|:---|:---|:---|
+| 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | [Code](solutions/Number-Theory/1979-find-greatest-common-divisor-of-array/Solution.java) |
 
 ### Sliding Window (1)
 
@@ -107,21 +123,25 @@ hello guyssss
 |---:|:---|:---|:---|
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | [Code](solutions/Stack/3561-resulting-string-after-adjacent-removals/Solution.java) |
 
-### String (3)
+### String (4)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | [Code](solutions/String/0006-zigzag-conversion/Solution.java) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [Code](solutions/String/0058-length-of-last-word/Solution.java) |
 | 2213 | [Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character/) | Hard | [Code](solutions/String/2213-longest-substring-of-one-repeating-character/Solution.java) |
 | 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | Medium | [Code](solutions/String/3499-maximize-active-section-with-trade-i/Solution.java) |
 
-### Two Pointers (4)
+### Two Pointers (7)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [Code](solutions/Two-Pointers/0015-3sum/Solution.java) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [Code](solutions/Two-Pointers/0026-remove-duplicates-from-sorted-array/Solution.java) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [Code](solutions/Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/Solution.java) |
+| 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [Code](solutions/Two-Pointers/0189-rotate-array/Solution.java) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | [Code](solutions/Two-Pointers/1961-check-if-string-is-a-prefix-of-array/Solution.java) |
+| 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | Medium | [Code](solutions/Two-Pointers/3867-sum-of-gcd-of-formed-pairs/Solution.java) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | [Code](solutions/Two-Pointers/3884-first-matching-character-from-both-ends/Solution.java) |
 
 ### Uncategorized (1)
