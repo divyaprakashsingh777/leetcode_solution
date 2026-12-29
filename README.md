@@ -4,7 +4,7 @@ hello guyssss
 ## Browse by topic
 
 <!-- index:start -->
-**30 problems archived** · 9 Easy · 15 Medium · 6 Hard
+**40 problems archived** · 13 Easy · 19 Medium · 8 Hard
 
 ### Array (2)
 
@@ -19,11 +19,12 @@ hello guyssss
 |---:|:---|:---|:---|
 | 3348 | [Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard | [Code](solutions/Backtracking/3348-smallest-divisible-digit-product-ii/Solution.java) |
 
-### Binary Search (1)
+### Binary Search (2)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [Code](solutions/Binary-Search/1201-ugly-number-iii/Solution.java) |
+| 3501 | [Maximize Active Section with Trade II](https://leetcode.com/problems/maximize-active-section-with-trade-ii/) | Hard | [Code](solutions/Binary-Search/3501-maximize-active-section-with-trade-ii/Solution.java) |
 
 ### Binary Search Tree (1)
 
@@ -31,11 +32,13 @@ hello guyssss
 |---:|:---|:---|:---|
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | [Code](solutions/Binary-Search-Tree/0108-convert-sorted-array-to-binary-search-tree/Solution.java) |
 
-### Bit Manipulation (1)
+### Bit Manipulation (3)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [Code](solutions/Bit-Manipulation/2897-apply-operations-on-array-to-maximize-sum-of-squares/Solution.java) |
+| 3513 | [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | Medium | [Code](solutions/Bit-Manipulation/3513-number-of-unique-xor-triplets-i/Solution.java) |
+| 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | Medium | [Code](solutions/Bit-Manipulation/3514-number-of-unique-xor-triplets-ii/Solution.java) |
 
 ### Dynamic Programming (4)
 
@@ -64,11 +67,19 @@ hello guyssss
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | Medium | [Code](solutions/Greedy/3723-maximize-sum-of-squares-of-digits/Solution.java) |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | Medium | [Code](solutions/Greedy/3727-maximum-alternating-sum-of-squares/Solution.java) |
 
-### Hash Table (1)
+### Hash Table (3)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [Code](solutions/Hash-Table/0013-roman-to-integer/Solution.java) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy | [Code](solutions/Hash-Table/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/Solution.java) |
+| 3518 | [Smallest Palindromic Rearrangement II](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/) | Hard | [Code](solutions/Hash-Table/3518-smallest-palindromic-rearrangement-ii/Solution.java) |
+
+### Heap (1)
+
+| # | Question | Difficulty | Solution |
+|---:|:---|:---|:---|
+| 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [Code](solutions/Heap/1464-maximum-product-of-two-elements-in-an-array/Solution.java) |
 
 ### Math (1)
 
@@ -82,18 +93,27 @@ hello guyssss
 |---:|:---|:---|:---|
 | 2904 | [Shortest and Lexicographically Smallest Beautiful String](https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/) | Medium | [Code](solutions/Sliding-Window/2904-shortest-and-lexicographically-smallest-beautiful-string/Solution.java) |
 
+### Sorting (3)
+
+| # | Question | Difficulty | Solution |
+|---:|:---|:---|:---|
+| 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | [Code](solutions/Sorting/0628-maximum-product-of-three-numbers/Solution.java) |
+| 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | Medium | [Code](solutions/Sorting/3517-smallest-palindromic-rearrangement-i/Solution.java) |
+| 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/) | Easy | [Code](solutions/Sorting/3536-maximum-product-of-two-digits/Solution.java) |
+
 ### Stack (1)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | [Code](solutions/Stack/3561-resulting-string-after-adjacent-removals/Solution.java) |
 
-### String (2)
+### String (3)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | [Code](solutions/String/0006-zigzag-conversion/Solution.java) |
 | 2213 | [Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character/) | Hard | [Code](solutions/String/2213-longest-substring-of-one-repeating-character/Solution.java) |
+| 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | Medium | [Code](solutions/String/3499-maximize-active-section-with-trade-i/Solution.java) |
 
 ### Two Pointers (4)
 
